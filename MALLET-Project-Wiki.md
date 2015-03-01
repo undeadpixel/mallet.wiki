@@ -48,12 +48,13 @@ The program is really easy to use and with few steps you can run viterbi algorit
 ```
 
 ## Which are the results MALLET produce?
-The output is presented in "_mallet_" extension that includes:
+The output is presented in "_.mallet_"extension. This format includes:
 
   * The name of the sequence (if the input is a FASTA file) or the number o sequence in the RAW file.
   * The SCORE given by each sequence in the viterbi algorithm.
   * The alignment including the sequence and the path given by the _HMM_ (80 characters per line).
-     * An example of output:
+
+An example of output:
 ```
 # S1928
 # -54.0364
@@ -90,10 +91,15 @@ MALLET has several interesting functions that you can run following the examples
 ```
 python mallet.py ACTION ARG1 ARG2 ...
 ```
-For all the functions there exist the possibility to create and output file with the results.
+For all the functions there exist the possibility to create and output file with the results if you end the command with a name with the "_.mallet_" extension. If not, the results were shown in the terminal. 
 
 **SAMPLING**
 
-The _SAMPLE_ function allows to generate a possible sequence and its path following the probabilities included in a _HMM_ given. To run this function you should type the command action "sample" with the LENGTH of the sequence you want to sample and the _HMM_ to use as arguments.
+The _SAMPLE_ function allows you to generate a possible sequence and its path following the probabilities included in a _HMM_ given. To run this function you should type the command action "sample" with the LENGTH of the sequence you want to sample and the _HMM_ to use as arguments.
 > python mallet.py sample LENGTH HMM_to_use [OUTPUT_MALLET_FILENAME]
+Example
+```
+python mallet.py sample 10 files/hmms/toy_model.tgf
+```
+This command will print in the terminal a possible sequence of at most 10 characters given by the "toy model" _HMM_.
 
