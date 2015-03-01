@@ -47,7 +47,10 @@ The program is really easy to use and with few steps you can run viterbi algorit
 4 T 0.4
 ```
 ## How does MALLET works?
-MALLET has several interesting functions that you can run following the examples provided here:
-
+MALLET has several interesting functions that you can run following the examples provided here. All of the functions follows the scheme of usage:
+```
+python mallet.py ACTION ARG1 ARG2 ...
+```
 **SAMPLING**
+The _SAMPLE_ function allows to generate 
 
