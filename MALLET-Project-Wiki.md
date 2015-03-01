@@ -86,7 +86,7 @@ IIIIII
 ```
 
  
-## How does MALLET works?
+## How does MALLET work?
 MALLET has several interesting functions that you can run following the examples provided here. All of the functions follows the scheme of usage:
 ```
 python mallet.py ACTION ARG1 ARG2 ...
@@ -97,6 +97,7 @@ For all the functions there exist the possibility to create and output file with
 
 The _SAMPLE_ function allows you to generate a possible sequence and its path following the probabilities included in a _HMM_ given. To run this function you should type the command action "sample" with the LENGTH of the sequence you want to sample and the _HMM_ to use as arguments.
 > python mallet.py sample LENGTH HMM_to_use [OUTPUT_MALLET_FILENAME]
+
 Example
 ```
 python mallet.py sample 10 files/hmms/toy_model.tgf
