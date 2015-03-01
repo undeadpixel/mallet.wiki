@@ -6,13 +6,11 @@ MALLET is a fully functional tool able to predict sequence motifs in nucleotide/
 
 ## What do I need to run MALLET?
 The program is really easy to use and with few steps you can run viterbi algorithms with your own data and models. To start using MALLET, ensure you have:
-   *A python 2.7.X interpreter in your computer.
-   *The mallet.py content of this repository all in the same directory.
-   *A set of nucleotide/protein sequences in one of the two formats:
-       *RAW: just the sequences, one per line.
-       *FASTA: a sequence identifier (started with ">") and the sequence in lines with <80 characters per line.
-
-* Hola me
+   * A python 2.7.X interpreter in your computer.
+   * The mallet.py content of this repository all in the same directory.
+   * A set of nucleotide/protein sequences in one of the two formats:
+       * RAW: just the sequences, one per line.
+       * FASTA: a sequence identifier (started with ">") and the sequence in lines with <80 characters per line.
 
  
 
