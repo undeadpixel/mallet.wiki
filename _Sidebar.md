@@ -1,2 +1,0 @@
-[Welcome to the MALLET wiki!](https://github.com/undeadpixel/mallet/wiki/MALLET-Project-Wiki#welcome-to-the-mallet-wiki)
-[What is MALLET?](https://github.com/undeadpixel/mallet/wiki/MALLET-Project-Wiki#what-is-mallet)
