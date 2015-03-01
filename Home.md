@@ -90,11 +90,12 @@ IIIIII
 MALLET has several interesting functions that you can run following the examples provided here. All of the functions follows the scheme of usage:
 > python mallet.py ACTION ARG1 ARG2 ...
 
-For all the functions there exist the possibility to create and output file with the results if you end the command with a name with the "_.mallet_" extension. If the name ends with "_.gz" the output will be gzipped. If no name is set, the results will be shown in the terminal. 
+For all the functions there exist the possibility to create and output file with the results if you end the command with a file name with the "_.mallet_" extension. If the name ends with "_.gz" the output will be gzipped. If no name is set, the results will be shown in the terminal. 
 
 **SAMPLING**
 
 The _SAMPLE_ function allows you to generate a possible sequence and its path following the probabilities included in a _HMM_ given. 
+
 To run this function you should type the command action "sample" with the LENGTH of the sequence you want to sample and the _HMM_ to use as arguments.
 > mallet.py sample LENGTH HMM_to_use [OUTPUT_MALLET_FILENAME]
 
@@ -108,6 +109,7 @@ This command will print in the terminal a possible sequence of at most 10 charac
 **VITERBI**
 
 The _VITERBI_ function runs the viterbi maximization algorithm to the given sequences and returns the scores and alignments.
+
 To run this function you need to define the _HMM_ and the set of sequences to use:
 > mallet.py viterbi HMM_TGF_FILE SEQUENCES_FILE [OUTPUT_MALLET_FILE]
 
@@ -119,6 +121,7 @@ python mallet.py viterbi files/hmms/toy_model.tgf files/sequences/context_real_d
 **SEQUENCE STATS**
 
 The _SEQUENCE STATS_ functions includes several actions to return a TSV with some positional metrics for the given sequences as the [Mutual Information Distance](http://en.wikipedia.org/wiki/Mutual_information) or the [Jensen-Shannon Divergence](http://en.wikipedia.org/wiki/Jensen%E2%80%93Shannon_divergence).
+
 To run this function you need a set of sequences and an ALPHABET (A string with all the emissions symbols (Example: "ACGT"). You can define or not a _tsv_ file output name where the results will be stored:
 > mallet.py sequence_stats SEQUENCES_FILE ALPHABET [OUTPUT_TSV_FILE]
 
@@ -130,6 +133,7 @@ python mallet.py sequence_stats files/sequences/real_human_donors.raw "ACGT"
 **FREQUENCIES**
 
 The _FREQUENCIES_ function generates a frequency matrix in _tsv_ including the probability of each emission symbol in each position for the given sequences.
+
 To run this function you need a set of sequences and an ALPHABET (A string with all the emissions symbols (Example: "ACGT"). You can define or not a _tsv_ file output name where the results will be stored and if the function have to use or not pseudocounts:
 > mallet.py frequencies SEQUENCES_FILE ALPHABET [OUTPUT_TSV_FILE] [--pseudocounts]
 
