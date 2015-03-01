@@ -9,3 +9,5 @@
 [How does MALLET work?](https://github.com/undeadpixel/mallet/wiki#how-does-mallet-work)
 
 [How to test my results?](https://github.com/undeadpixel/mallet/wiki#how-to-test-my-results)
+
+[ Which HMM are included in this repository?](https://github.com/undeadpixel/mallet/wiki#which-hmm-are-included-in-this-repository)
