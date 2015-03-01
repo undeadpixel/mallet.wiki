@@ -130,6 +130,8 @@ Example of usage:
 python mallet.py sequence_stats files/sequences/real_human_donors.raw "ACGT" 
 ```
 
+This function is really useful in case you want to know the positions of a sequence including more information and generate states for a more accurate _HMM_.
+
 **FREQUENCIES**
 
 The _FREQUENCIES_ function generates a frequency matrix in _tsv_ including the probability of each emission symbol in each position for the given sequences.
