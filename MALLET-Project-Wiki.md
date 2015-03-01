@@ -12,6 +12,7 @@ The program is really easy to use and with few steps you can run viterbi algorit
    * The content of this repository all in the same directory.
    * A set of nucleotide/protein sequences in one of the two formats:
        * RAW: just the sequences, one per line.
+           * In order to test the program you can find [here](http://regulatorygenomics.upf.edu/courses/Master_AGB/Exercise_HMM/encode_projected_exons.50bp+donor+30bp.txt) a set of context real 5' Splice Site donor sequences.
        * FASTA: a sequence identifier (started with ">") and the sequence in lines with <80 characters per line.
    * A Hidden Markov Model in _tgf_ format file containing three parts:
        * The **STATES** of your _HMM_. Each line should include a number, the name of the state and the symbol you want to have in the path generated. Remember to include always the BEGIN and END states.
