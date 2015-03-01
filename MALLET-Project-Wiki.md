@@ -52,6 +52,7 @@ MALLET has several interesting functions that you can run following the examples
 python mallet.py ACTION ARG1 ARG2 ...
 ```
 For all the functions there exist the possibility to create and output file with the results. The output is presented in "_mallet_" extension that includes:
+
     * The name of the sequence (if the input is a FASTA file) or the number o sequence in the RAW file.
     * The SCORE given by each sequence in the viterbi algorithm.
     * The alignment including the sequence and the path given by the _HMM_ (80 characters per line).
