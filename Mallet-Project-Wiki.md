@@ -1,4 +1,4 @@
-### Welcome to the MALLET wiki!
+## Welcome to the MALLET wiki!
 This is the wiki of the MALLET project developed by Josep Arús Pous and Samuel Miravet Verde for the subject of Advance Genome Bioinformatics of the Master in _Bioinformatics for Health Sciences_.
 
 ## What is MALLET?
