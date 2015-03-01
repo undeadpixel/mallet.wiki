@@ -116,4 +116,7 @@ An example with the data provided in this repository could be:
 python mallet.py viterbi files/hmms/toy_model.tgf files/sequences/context_real_donors.raw
 ```
 
+**SEQUENCE STATS**
+The _SEQUENCE STATS_ functions includes several actions to return a TSV with some positional metrics for the given sequences.
+
 ## How to test my results?
