@@ -141,4 +141,4 @@ python mallet.py frequencies files/sequences/real_human_donors.raw "ACGT" --pseu
 ## How to test my results?
 
 
-## Which _HMM_ are included in this repository?
+## Which _HMMs_ are included in this repository?
