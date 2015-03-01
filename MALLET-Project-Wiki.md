@@ -13,15 +13,16 @@ The program is really easy to use and with few steps you can run viterbi algorit
        * FASTA: a sequence identifier (started with ">") and the sequence in lines with <80 characters per line.
    * A Hidden Markov Model in _tgf_ format file conatining three parts:
        * The **STATES** of your _HMM_. Each line should include a number, the name of the state and the symbol you want to have in the path generated. Remember to include always the BEGIN and END states.
+       * The **TRANSITIONS** of the _HMM_. The lines of this field include a pair of numbers, being the first number from where we go; and the second one representing to the state we transite. Note that each state have to have a sum of transitions of 1.0.
+       * A set of **EMISSIONS** for each state, including the emission probabilities of each symbol of the state. For instance, in DNA we would need four emissions probabilities for each state (A, C, G, and T). Note that the sum of emissions of a state have to be 1.0.
+       * An example of [this](https://github.com/undeadpixel/mallet/blob/master/files/images/toy_model.svg) "toy model" _HMM_ in _tgf_ would be:
+
 ```
 1 Begin BEGIN
 2 Exon E
 3 5SS * 
 4 Intron I
 5 End END
-```
-       * The **TRANSITIONS** of the _HMM_. The lines of this field include a pair of numbers, being the first number from where we go; and the second one representing to the state we transite. Note that each state have to have a sum of transitions of 1.0.
-``` 
 # transitions
 1 2 1.0
 2 2 0.9
@@ -29,7 +30,6 @@ The program is really easy to use and with few steps you can run viterbi algorit
 3 4 1.0
 4 4 0.9
 4 5 0.1
-```
 # emissions
 2 A 0.25
 2 C 0.25
@@ -41,7 +41,7 @@ The program is really easy to use and with few steps you can run viterbi algorit
 4 C 0.1
 4 G 0.1
 4 T 0.4
-
+```
 
 
  
