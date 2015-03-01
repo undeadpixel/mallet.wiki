@@ -4,33 +4,36 @@ This is the wiki of the MALLET project developed by Josep Arús Pous and Samuel 
 ## What is MALLET?
 MALLET is a fully functional tool able to predict sequence motifs in nucleotide/protein sequences based on Hidden Markov Models (_HMM_) applied using the [Viterbi Algorithm] (http://en.wikipedia.org/wiki/Viterbi_algorithm).
 
+The initial function demanded was the detection of 5' Splice Sites in DNA sequences, consequently, all the examples exposed here are focused in this function. However, the implementation is widely general so can be used in other context with no problems.
+
 ## What do I need to run MALLET?
 The program is really easy to use and with few steps you can run viterbi algorithms with your own data and models. To start using MALLET, ensure you have:
    * A python 2.7.X interpreter in your computer.
-   * The mallet.py content of this repository all in the same directory.
+   * The content of this repository all in the same directory.
    * A set of nucleotide/protein sequences in one of the two formats:
        * RAW: just the sequences, one per line.
        * FASTA: a sequence identifier (started with ">") and the sequence in lines with <80 characters per line.
-   * A Hidden Markov Model in _tgf_ format file conatining three parts:
+   * A Hidden Markov Model in _tgf_ format file containing three parts:
        * The **STATES** of your _HMM_. Each line should include a number, the name of the state and the symbol you want to have in the path generated. Remember to include always the BEGIN and END states.
        * The **TRANSITIONS** of the _HMM_. The lines of this field include a pair of numbers, being the first number from where we go; and the second one representing to the state we transite. Note that each state have to have a sum of transitions of 1.0.
        * A set of **EMISSIONS** for each state, including the emission probabilities of each symbol of the state. For instance, in DNA we would need four emissions probabilities for each state (A, C, G, and T). Note that the sum of emissions of a state have to be 1.0.
            * An example of [this](https://github.com/undeadpixel/mallet/blob/master/files/images/toy_model.svg) "toy model" _HMM_ in _tgf_ would be:
 
 ```
+#STATES
 1 Begin BEGIN
 2 Exon E
 3 5SS * 
 4 Intron I
 5 End END
-# transitions
+#TRANSITIONS
 1 2 1.0
 2 2 0.9
 2 3 0.1
 3 4 1.0
 4 4 0.9
 4 5 0.1
-# emissions
+#EMISSIONS
 2 A 0.25
 2 C 0.25
 2 G 0.25
@@ -42,9 +45,5 @@ The program is really easy to use and with few steps you can run viterbi algorit
 4 G 0.1
 4 T 0.4
 ```
+## How does MALLET works?
 
-
- 
-
-## How does it works?
-The initial function demanded was the detection of 5' Splice Sites in DNA sequences and the examples 
