@@ -12,6 +12,30 @@ The program is really easy to use and with few steps you can run viterbi algorit
        * RAW: just the sequences, one per line.
        * FASTA: a sequence identifier (started with ">") and the sequence in lines with <80 characters per line.
    * A Hidden Markov Model in _tgf_ format consisted in:
+         >1 Begin BEGIN
+2 Exon E
+3 5SS *
+4 Intron I
+5 End END
+# transitions
+1 2 1.0
+2 2 0.9
+2 3 0.1
+3 4 1.0
+4 4 0.9
+4 5 0.1
+# emissions
+2 A 0.25
+2 C 0.25
+2 G 0.25
+2 T 0.25
+3 A 0.05
+3 G 0.95
+4 A 0.4
+4 C 0.1
+4 G 0.1
+4 T 0.4
+
 
 
  
