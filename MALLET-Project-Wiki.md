@@ -10,9 +10,11 @@ The program is really easy to use and with few steps you can run viterbi algorit
    * The mallet.py content of this repository all in the same directory.
    * A set of nucleotide/protein sequences in one of the two formats:
        * RAW: just the sequences, one per line.
+
 `ACTCGATGACGA
 ACATTTAC
 ACTTTACCAAAGGGGTAATATATTT`
+
        * FASTA: a sequence identifier (started with ">") and the sequence in lines with <80 characters per line.
 
 
