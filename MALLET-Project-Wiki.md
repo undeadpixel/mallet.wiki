@@ -51,6 +51,20 @@ MALLET has several interesting functions that you can run following the examples
 ```
 python mallet.py ACTION ARG1 ARG2 ...
 ```
+For all the functions there exist the possibility to create and output file with the results. The output is presented in "_mallet_" extension that includes:
+    * The name of the sequence.
+    * The alignment including the sequence and the path given by the _HMM_ (80 characters per line).
+        * An example of output:
+```
+# Sequence
+
+CCTCAGGTCGGTACAAATTCGTTCCTACTCATTGGCAA
+EEE234*67890IIIIIIIIIIIIIIIIIIIIIIIIII
+```
+
+
 **SAMPLING**
-The _SAMPLE_ function allows to generate 
+
+The _SAMPLE_ function allows to generate a possible sequence and its path following the probabilities included in a _HMM_ given. To run this function you should type the command action "sample" with the LENGTH of the sequence you want to sample and the _HMM_ to use as arguments.
+> python mallet.py sample LENGTH HMM_to_use [OUTPUT_MALLET_FILENAME]
 
