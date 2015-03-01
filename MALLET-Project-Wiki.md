@@ -46,17 +46,14 @@ The program is really easy to use and with few steps you can run viterbi algorit
 4 G 0.1
 4 T 0.4
 ```
-## How does MALLET works?
-MALLET has several interesting functions that you can run following the examples provided here. All of the functions follows the scheme of usage:
-```
-python mallet.py ACTION ARG1 ARG2 ...
-```
-For all the functions there exist the possibility to create and output file with the results. The output is presented in "_mallet_" extension that includes:
 
-   * The name of the sequence (if the input is a FASTA file) or the number o sequence in the RAW file.
-   * The SCORE given by each sequence in the viterbi algorithm.
-   * The alignment including the sequence and the path given by the _HMM_ (80 characters per line).
-      * An example of output:
+## Which are the results MALLET produce?
+The output is presented in "_mallet_" extension that includes:
+
+  * The name of the sequence (if the input is a FASTA file) or the number o sequence in the RAW file.
+  * The SCORE given by each sequence in the viterbi algorithm.
+  * The alignment including the sequence and the path given by the _HMM_ (80 characters per line).
+     * An example of output:
 ```
 # S1928
 # -54.0364
@@ -87,6 +84,13 @@ IIIIII
 
 ```
 
+ 
+## How does MALLET works?
+MALLET has several interesting functions that you can run following the examples provided here. All of the functions follows the scheme of usage:
+```
+python mallet.py ACTION ARG1 ARG2 ...
+```
+For all the functions there exist the possibility to create and output file with the results.
 
 **SAMPLING**
 
