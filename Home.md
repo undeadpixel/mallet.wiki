@@ -142,7 +142,8 @@ Example of usage:
 python mallet.py frequencies files/sequences/real_human_donors.raw "ACGT" --pseudocounts
 ```
 
-## How to test my results?
+## How to test and compare my results?
 
+If you download this repository 
 
 ## Which _HMMs_ are included in this repository?
