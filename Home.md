@@ -165,4 +165,6 @@ The script roc_curve.py includes an implementation to generate the data needed t
 
 JOSEP : How to run it?????
 
+## Workflow to generate a new model and run it
+
 ## Which _HMMs_ are included in this repository?
