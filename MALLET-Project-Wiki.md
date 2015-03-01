@@ -12,6 +12,8 @@ The program is really easy to use and with few steps you can run viterbi algorit
        *RAW: just the sequences, one per line.
        *FASTA: a sequence identifier (started with ">") and the sequence in lines with <80 characters per line.
 
+* Hola me
+
  
 
 ## How does it works?
