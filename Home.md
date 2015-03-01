@@ -96,7 +96,7 @@ For all the functions there exist the possibility to create and output file with
 
 The _SAMPLE_ function allows you to generate a possible sequence and its path following the probabilities included in a _HMM_ given. 
 To run this function you should type the command action "sample" with the LENGTH of the sequence you want to sample and the _HMM_ to use as arguments.
-> python mallet.py sample LENGTH HMM_to_use [OUTPUT_MALLET_FILENAME]
+> mallet.py sample LENGTH HMM_to_use [OUTPUT_MALLET_FILENAME]
 
 Example using the data provided in this repository:
 ```
@@ -117,6 +117,28 @@ python mallet.py viterbi files/hmms/toy_model.tgf files/sequences/context_real_d
 ```
 
 **SEQUENCE STATS**
-The _SEQUENCE STATS_ functions includes several actions to return a TSV with some positional metrics for the given sequences.
+
+The _SEQUENCE STATS_ functions includes several actions to return a TSV with some positional metrics for the given sequences as the [Mutual Information Distance](http://en.wikipedia.org/wiki/Mutual_information) or the [Jensen-Shannon Divergence](http://en.wikipedia.org/wiki/Jensen%E2%80%93Shannon_divergence).
+To run this function you need a set of sequences and an ALPHABET (A string with all the emissions symbols (Example: "ACGT"). You can define or not a _tsv_ file output name where the results will be stored:
+> mallet.py sequence_stats SEQUENCES_FILE ALPHABET [OUTPUT_TSV_FILE]
+
+Example of usage:
+```
+python mallet.py sequence_stats files/sequences/real_human_donors.raw "ACGT" 
+```
+
+**FREQUENCIES**
+
+The _FREQUENCIES_ function generates a frequency matrix in _tsv_ including the probability of each emission symbol in each position for the given sequences.
+To run this function you need a set of sequences and an ALPHABET (A string with all the emissions symbols (Example: "ACGT"). You can define or not a _tsv_ file output name where the results will be stored and if the function have to use or not pseudocounts:
+> mallet.py frequencies SEQUENCES_FILE ALPHABET [OUTPUT_TSV_FILE] [--pseudocounts]
+
+Example of usage:
+```
+python mallet.py frequencies files/sequences/real_human_donors.raw "ACGT" --pseudocounts
+```
 
 ## How to test my results?
+
+
+## Which _HMM_ are included in this repository?
