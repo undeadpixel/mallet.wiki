@@ -161,7 +161,7 @@ This will show in the terminal the values of sensitivity, specificity and accura
 
 **COMPARING**
 
-The script roc_curve.py includes an implementation to generate the data needed to plot the [ROC Curve](http://en.wikipedia.org/wiki/Receiver_operating_characteristic) and the [Precision Curve](http://en.wikipedia.org/wiki/Precision_and_recall). 
+The script roc_curve.py includes an implementation to generate the data needed to plot the [ROC Curve](http://en.wikipedia.org/wiki/Receiver_operating_characteristic) and the [Precision Curve](http://en.wikipedia.org/wiki/Precision_and_recall), very useful graphs to compare the precision and accuracy of different models. 
 
 JOSEP : How to run it?????
 
