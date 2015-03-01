@@ -1,6 +1,11 @@
 [Welcome to the MALLET wiki!](https://github.com/undeadpixel/mallet/wiki#welcome-to-the-mallet-wiki)
+
 [What is MALLET?](https://github.com/undeadpixel/mallet/wiki#what-is-mallet)
+
 [What do I need to run MALLET?](https://github.com/undeadpixel/mallet/wiki#what-do-i-need-to-run-mallet)
+
 [Which are the results MALLET produce?](https://github.com/undeadpixel/mallet/wiki#which-are-the-results-mallet-produce)
+
 [How does MALLET work?](https://github.com/undeadpixel/mallet/wiki#how-does-mallet-work)
+
 [How to test my results?](https://github.com/undeadpixel/mallet/wiki#how-to-test-my-results)
