@@ -144,6 +144,23 @@ python mallet.py frequencies files/sequences/real_human_donors.raw "ACGT" --pseu
 
 ## How to test and compare my results?
 
-If you download this repository 
+If you download this repository you will have access to two interesting python scripts that will allow you to test and compare the the results obtained running MALLET.
+
+**TESTING**
+
+The _sp_and_sn.py_ scripts provides the possibility of computing the [sensitivity and specificity](http://en.wikipedia.org/wiki/Sensitivity_and_specificity) of the results givne by several models for a determined set of sequences. 
+
+To run it, edit the script variables "sequences" (assign the file containing the sequences to test) and "hmms" (a list of your _HMMs_ to test) and just type:
+```
+python sp_and_sn.py
+```
+
+This will show in the terminal the values of sensitivity, specificity and accuracy of the models given a labeled/known sequences.
+
+**COMPARING**
+
+The script roc_curve.py includes an implementation to generate the data needed to plot the [ROC Curve](http://en.wikipedia.org/wiki/Receiver_operating_characteristic) and the [Precision Curve](http://en.wikipedia.org/wiki/Precision_and_recall). 
+
+JOSEP : How to run it?????
 
 ## Which _HMMs_ are included in this repository?
