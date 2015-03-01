@@ -91,16 +91,27 @@ MALLET has several interesting functions that you can run following the examples
 ```
 python mallet.py ACTION ARG1 ARG2 ...
 ```
-For all the functions there exist the possibility to create and output file with the results if you end the command with a name with the "_.mallet_" extension. If not, the results were shown in the terminal. 
+For all the functions there exist the possibility to create and output file with the results if you end the command with a name with the "_.mallet_" extension. If the name ends with "_.gz" the output will be gzipped. If no name is set, the results will be shown in the terminal. 
 
 **SAMPLING**
 
-The _SAMPLE_ function allows you to generate a possible sequence and its path following the probabilities included in a _HMM_ given. To run this function you should type the command action "sample" with the LENGTH of the sequence you want to sample and the _HMM_ to use as arguments.
+The _SAMPLE_ function allows you to generate a possible sequence and its path following the probabilities included in a _HMM_ given. 
+To run this function you should type the command action "sample" with the LENGTH of the sequence you want to sample and the _HMM_ to use as arguments.
 > python mallet.py sample LENGTH HMM_to_use [OUTPUT_MALLET_FILENAME]
 
-Example
+Example using the data provided in this repository:
 ```
 python mallet.py sample 10 files/hmms/toy_model.tgf
 ```
 This command will print in the terminal a possible sequence of at most 10 characters given by the "toy model" _HMM_.
+
+
+**VITERBI**
+
+The _VITERBI_ function runs the viterbi maximization algorithm to the given sequences and returns the scores and alignments.
+To run this function use:
+> mallet.py viterbi HMM_TGF_FILE SEQUENCES_FILE [OUTPUT_MALLET_FILE]
+
+HMM_TGF_FILE: A TGF file with the HMM.
+SEQUENCES_FILE: A RAW or FASTA file name with the sequences (view docs)
 
