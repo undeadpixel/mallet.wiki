@@ -108,9 +108,11 @@ This command will print in the terminal a possible sequence of at most 10 charac
 **VITERBI**
 
 The _VITERBI_ function runs the viterbi maximization algorithm to the given sequences and returns the scores and alignments.
-To run this function use:
+To run this function you need to define the _HMM_ and the set of sequences to use:
 > mallet.py viterbi HMM_TGF_FILE SEQUENCES_FILE [OUTPUT_MALLET_FILE]
 
-HMM_TGF_FILE: A TGF file with the HMM.
-SEQUENCES_FILE: A RAW or FASTA file name with the sequences (view docs)
+An example with the data provided in this repository could be:
+```
+python mallet.py viterbi files/hmms/toy_model.tgf files/sequences/context_real_donors.raw
+```
 
