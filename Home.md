@@ -116,3 +116,4 @@ An example with the data provided in this repository could be:
 python mallet.py viterbi files/hmms/toy_model.tgf files/sequences/context_real_donors.raw
 ```
 
+## How to test my results?
