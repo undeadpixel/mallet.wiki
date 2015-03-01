@@ -15,7 +15,7 @@ The program is really easy to use and with few steps you can run viterbi algorit
        * The **STATES** of your _HMM_. Each line should include a number, the name of the state and the symbol you want to have in the path generated. Remember to include always the BEGIN and END states.
        * The **TRANSITIONS** of the _HMM_. The lines of this field include a pair of numbers, being the first number from where we go; and the second one representing to the state we transite. Note that each state have to have a sum of transitions of 1.0.
        * A set of **EMISSIONS** for each state, including the emission probabilities of each symbol of the state. For instance, in DNA we would need four emissions probabilities for each state (A, C, G, and T). Note that the sum of emissions of a state have to be 1.0.
-       * An example of [this](https://github.com/undeadpixel/mallet/blob/master/files/images/toy_model.svg) "toy model" _HMM_ in _tgf_ would be:
+           * An example of [this](https://github.com/undeadpixel/mallet/blob/master/files/images/toy_model.svg) "toy model" _HMM_ in _tgf_ would be:
 
 ```
 1 Begin BEGIN
