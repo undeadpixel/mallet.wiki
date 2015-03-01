@@ -2,7 +2,7 @@
 This is the wiki of the MALLET project developed by Josep Arús Pous and Samuel Miravet Verde for the subject of Advance Genome Bioinformatics of the Master in _Bioinformatics for Health Sciences_.
 
 ## What is MALLET?
-MALLET is a fully functional tool able to predict sequence motifs in nucleotide/protein sequences based on Hidden Markov Models applied using the [Viterbi Algorithm] (http://en.wikipedia.org/wiki/Viterbi_algorithm).
+MALLET is a fully functional tool able to predict sequence motifs in nucleotide/protein sequences based on Hidden Markov Models (_HMM_) applied using the [Viterbi Algorithm] (http://en.wikipedia.org/wiki/Viterbi_algorithm).
 
 ## What do I need to run MALLET?
 The program is really easy to use and with few steps you can run viterbi algorithms with your own data and models. To start using MALLET, ensure you have:
@@ -11,7 +11,8 @@ The program is really easy to use and with few steps you can run viterbi algorit
    * A set of nucleotide/protein sequences in one of the two formats:
        * RAW: just the sequences, one per line.
        * FASTA: a sequence identifier (started with ">") and the sequence in lines with <80 characters per line.
-   * A Hidden Markov Model in _tgf_ format consisted in:
+   * A Hidden Markov Model in _tgf_ format file conatining three parts:
+       * The **STATES** of your _HMM_. Each line should include a number, the name of the state and the symbol you want to have in the path generated. Remember to include always the BEGIN and END states.
 ```
 1 Begin BEGIN
 2 Exon E
@@ -19,7 +20,8 @@ The program is really easy to use and with few steps you can run viterbi algorit
 4 Intron I
 5 End END
 ```
-
+       * The **TRANSITIONS** of the _HMM_. The lines of this field include a pair of numbers, being the first number from where we go; and the second one representing to the state we transite. Note that each state have to have a sum of transitions of 1.0.
+``` 
 # transitions
 1 2 1.0
 2 2 0.9
@@ -27,6 +29,7 @@ The program is really easy to use and with few steps you can run viterbi algorit
 3 4 1.0
 4 4 0.9
 4 5 0.1
+```
 # emissions
 2 A 0.25
 2 C 0.25
