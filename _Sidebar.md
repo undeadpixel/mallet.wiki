@@ -10,4 +10,6 @@
 
 [How to test and compare my results?](https://github.com/undeadpixel/mallet/wiki#how-to-test-and-compare-my-results)
 
+[Workflow to generate a new model and run it](https://github.com/undeadpixel/mallet/wiki#workflow-to-generate-a-new-model-and-run-it)
+
 [ Which HMMs are included in this repository?](https://github.com/undeadpixel/mallet/wiki#which-hmm-are-included-in-this-repository)
