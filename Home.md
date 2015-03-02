@@ -167,4 +167,11 @@ JOSEP : How to run it?????
 
 ## Workflow to generate a new model and run it
 
+Let's imagine you want to detect a motif in your sequence using _HMM_, what should you do?
+
+First of all, MALLET provides a complete set of functions to develop a process of motif detection from scratch, so you have already find all the things you need!
+
+Here you have a brief workflow that would give you the opportunity to apply your own _HMM_ to your set of sequences, test the results or compare between possible solutions.
+
+1. 
 ## Which _HMMs_ are included in this repository?
