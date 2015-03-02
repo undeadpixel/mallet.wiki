@@ -175,7 +175,7 @@ Here you have a brief workflow that would give you the opportunity to apply your
 
 1. We have a set of sequences (or just a sequence) in RAW or FASTA format and we want to find a determined motif (transcription termination hairpins for example) using a _HMM_.
 2. We need to create the _HMM_ before running MALLET and we have two possible ways:
-   2.1. 
+    2.1. 
 
 
 
