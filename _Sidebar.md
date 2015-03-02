@@ -12,4 +12,4 @@
 
 [Workflow to generate a new model and run it](https://github.com/undeadpixel/mallet/wiki#workflow-to-generate-a-new-model-and-run-it)
 
-[ Which HMMs are included in this repository?](https://github.com/undeadpixel/mallet/wiki#which-hmm-are-included-in-this-repository)
+[ Which HMMs are included in this repository?](https://github.com/undeadpixel/mallet/wiki#which-hmms-are-included-in-this-repository)
