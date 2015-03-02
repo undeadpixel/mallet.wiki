@@ -90,7 +90,7 @@ IIIIII
 MALLET has several interesting functions that you can run following the examples provided here. All of the functions follows the scheme of usage:
 > python mallet.py ACTION ARG1 ARG2 ...
 
-For all the functions there exist the possibility to create and output file with the results if you end the command with a file name with the "_.mallet_" extension. If the name ends with "_.gz" the output will be gzipped. If no name is set, the results will be shown in the terminal. 
+For all the functions there exist the possibility to create and output file with the results if you end the command with a file name with the "_.mallet_" extension. If the name ends with "_.gz_" the output will be gzipped. If no name is set, the results will be shown in the terminal. 
 
 **SAMPLING**
 
