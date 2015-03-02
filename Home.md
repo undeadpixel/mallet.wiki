@@ -146,7 +146,7 @@ python mallet.py frequencies files/sequences/real_human_donors.raw "ACGT" --pseu
 
 ## How to test and compare my results?
 
-If you download this repository you will have access to two interesting python scripts that will allow you to test and compare the the results obtained running MALLET.
+If you download this repository you will have access to two interesting python scripts that will allow you to test and compare the the results obtained running MALLET. The scripts are located in the "scripts" directory.
 
 **TESTING**
 
