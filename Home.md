@@ -154,7 +154,7 @@ The _sp_and_sn.py_ scripts provides the possibility of computing the [sensitivit
 
 To run it, edit the script variables "sequences" (assign the file containing the sequences to test) and "hmms" (a list of your _HMMs_ to test) and just type:
 ```
-python sp_and_sn.py
+python scripts/sp_and_sn.py
 ```
 
 This will show in the terminal the values of sensitivity, specificity and accuracy of the models given a labeled/known sequences.
@@ -162,6 +162,13 @@ This will show in the terminal the values of sensitivity, specificity and accura
 **COMPARING**
 
 The script roc_curve.py includes an implementation to generate the data needed to plot the [ROC Curve](http://en.wikipedia.org/wiki/Receiver_operating_characteristic) and the [Precision Curve](http://en.wikipedia.org/wiki/Precision_and_recall), very useful graphs to compare the precision and accuracy of different models. 
+
+
+> python scripts/roc_curves.py HMM_TG_FILE SEQUENCES_FILE
+
+```
+python scripts/roc_curves.py files/hmms/toy_model.tgf files/sequences/context_real_donors.raw
+```
 
 To run it you should define the _HMMs_ and the set of testing sequences and the script will return a _tsv_ file ready to use in R, excel, matlab, and so on in order to plot the graphs. 
 
@@ -212,4 +219,3 @@ In the path "files/hmms" you can find several _HMMs_ for the detection of 5'SS a
 * _postint_u1_comp_4tia1.tgf_ : the model with more biological sense. It restricts the sequence to have only one TIA1 binding region with at least 4 positions. This model gives a sensitivity of 94.0933 %.
 
 * _u1_comp_4tia1.tgf_ : a strict TIA1 binding model where the TIA1 region have to be immediately after the splice site region (it also have the features of the previous ones). This gives a sensitivity of 94.2487 %.
-
