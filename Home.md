@@ -175,8 +175,8 @@ Here you have a brief workflow that would give you the opportunity to apply your
 
 1. We have a set of sequences (or just a sequence) in RAW or FASTA format and we want to find a determined motif (transcription termination hairpins for example) using a _HMM_.
 2. We need to create the _HMM_ before running MALLET and we have two possible ways in order to get the probabilities:
-    2.1. If you have a very big set of sequences, a good idea would be to run an [N-fold Cross Validation](http://en.wikipedia.org/wiki/Cross-validation_%28statistics%29) in which you iteratively divide your data in a training set, that you use to obtain the model, and a testing test which will be use to test it.
-    2.2. If you have only one sequence or a little sample size, try to find a training set on internet or find an experiment using real data of the motif you need. 
+   2.1. If you have a very big set of sequences, a good idea would be to run an [N-fold Cross Validation](http://en.wikipedia.org/wiki/Cross-validation_%28statistics%29) in which you iteratively divide your data in a training set, that you use to obtain the model, and a testing test which will be use to test it.
+   2.2. If you have only one sequence or a little sample size, try to find a training set on internet or find an experiment using real data of the motif you need. 
 3. In order to obatin the emission probabilities of the positions you can use the FREQUENCIES function explained in the part of "How does MALLET work?".
 4. To define the states you have to consider that, usually, the more states the more accurate but this could imply higher computational cost or overfitting. A good idea to determine how many states you should include is using the SEQUENCE STATS function in order to know which are the states containing more relevant information. 
 5. To define the transitions a study of the probability of finding the motif would be necessary. This implies a bibliographic search or test all the combinations over your training set and choose the one that maximizes the detection.
