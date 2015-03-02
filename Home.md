@@ -4,7 +4,7 @@ This is the wiki of the MALLET project developed by Josep Arús Pous and Samuel 
 ## What is MALLET?
 MALLET is a fully functional tool able to predict sequence motifs in nucleotide/protein sequences based on Hidden Markov Models (_HMM_) applied using the [Viterbi Algorithm] (http://en.wikipedia.org/wiki/Viterbi_algorithm).
 
-The initial function demanded was the detection of 5' Splice Sites in DNA sequences, consequently, all the examples exposed here are focused in this function. However, the implementation is widely general so can be used in other context with no problems.
+The initial function demanded was the detection of 5' Splice Sites (5'SS) in DNA sequences, consequently, all the examples exposed here are focused in this function. However, the implementation is widely general so can be used in other context with no problems.
 
 ## What do I need to run MALLET?
 The program is really easy to use and with few steps you can run viterbi algorithms with your own data and models. To start using MALLET, ensure you have:
@@ -194,3 +194,10 @@ Here you have a brief workflow that would give you the opportunity to apply your
 8. You can test your results using the _sp_and_sn.py_ script and compare between several _HMM_ thanks to the ROC and Precision recall curves implemented in the _roc_curves.py_ script.  
 
 ## Which _HMMs_ are included in this repository?
+
+In the path "files/hmms" you can find several _HMMs_ for the detection of 5'SS and here you can find their main features.
+
+* _toy_model.tgf_: a trivial toy model to detect 5' SS with a sensitivity of 7.7202 %.
+* _u1_complete.tgf_: a model icluding 9 states corresponding to the motif that binds the [U1 snRNP](http://en.wikipedia.org/wiki/U1_spliceosomal_RNA). This improve the sensitivity to 94.1451 %.
+* _u1_2_8.tgf_: the same philosophy than _u1_complete_ but removing the states 1 and 9 in order to avoid possible overfitting. This model has a sensitivity of 91.6580 %.
+* _u1_3_7.tgf_: if you want to be sure you are not overfitting, use this model which erases the positions 2 and 8 respect the previous model given a sensitivity of 78.6010 %.
