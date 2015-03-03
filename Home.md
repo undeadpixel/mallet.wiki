@@ -216,4 +216,6 @@ In the path "files/hmms" you can find several _HMMs_ for the detection of 5'SS a
 
 * _small_prob_4TIA1.tgf_ : an improvement of the previous model forcing the TIA1 binding site has to be at least four positions. This increase the sensitivity to 91.2453 %.
 
-* _postint_u1_4tia1.tgf_ : the model with more biological sense. It restricts the sequence to have only one TIA1 binding region with at least 4 positions. This model gives a sensitivity of 91.1399 %.
+* _comp_prob_tia1.tgf_ : _HMM_ including [TIA1 binding site](http://www.ncbi.nlm.nih.gov/pubmed/10938105) modifying the _u1_complete.tgf_ model. It gives a sensitivity of 93.8342 % but could be overfitting.
+
+* _comp_prob_4tia1.tgf_ : an improvement of the previous model forcing the TIA1 binding site has to be at least four positions. This increase the sensitivity to 94.0415 %.
