@@ -206,16 +206,14 @@ In the path "files/hmms" you can find several _HMMs_ for the detection of 5'SS a
 
 * _toy_model.tgf_ : a trivial toy model to detect 5' SS with a sensitivity of 7.7202 %.
 
-* _u1_complete.tgf_ : a model icluding 9 states corresponding to the motif that binds the [U1 snRNP](http://en.wikipedia.org/wiki/U1_spliceosomal_RNA). This improve the sensitivity to 94.1451 %.
+* _u1_complete.tgf_ : a model icluding 9 states corresponding to the motif that binds the [U1 snRNP](http://en.wikipedia.org/wiki/U1_spliceosomal_RNA). This improve the sensitivity to 64.4041 %.
 
-* _u1_2_8.tgf_ : the same philosophy than _u1_complete_ but removing the states 1 and 9 in order to avoid possible overfitting. This model has a sensitivity of 91.6580 %.
+* _u1_2_8.tgf_ : the same philosophy than _u1_complete_ but removing the states 1 and 9 in order to avoid possible overfitting. This model has a sensitivity of 61.3990 %.
 
-* _u1_3_7.tgf_ : if you want to be sure you are not overfitting, use this model which erases the positions 2 and 8 respect the previous model given a sensitivity of 78.6010 %.
+* _u1_3_7.tgf_ : if you want to be sure you are not overfitting, use this model which erases the positions 2 and 8 respect the previous model given a sensitivity of 43.7306 %.
 
 * _small_prob_tia1.tgf_ : a first approach of _HMM_ including [TIA1 binding site](http://www.ncbi.nlm.nih.gov/pubmed/10938105) modifying the _u1_2_8.tgf_ model. It gives a sensitivity of 91.1399 %.
 
 * _small_prob_4TIA1.tgf_ : an improvement of the previous model forcing the TIA1 binding site has to be at least four positions. This increase the sensitivity to 91.2453 %.
 
-* _postint_u1_comp_4tia1.tgf_ : the model with more biological sense. It restricts the sequence to have only one TIA1 binding region with at least 4 positions. This model gives a sensitivity of 94.0933 %.
-
-* _u1_comp_4tia1.tgf_ : a strict TIA1 binding model where the TIA1 region have to be immediately after the splice site region (it also have the features of the previous ones). This gives a sensitivity of 94.2487 %.
+* _postint_u1_4tia1.tgf_ : the model with more biological sense. It restricts the sequence to have only one TIA1 binding region with at least 4 positions. This model gives a sensitivity of 91.1399 %.
